@@ -1,0 +1,339 @@
+:root {
+  --bg: #f3f8f3;
+  --ink: #172f24;
+  --forest: #235c43;
+  --green: #28664b;
+  --muted: #516a5a;
+  --line: #d5e3d8;
+  --soft: #e5f0e7;
+  --grid-dot: #28664b21;
+}
+:root[data-theme="dark"] {
+  --bg: #101e18;
+  --paper: #192c23;
+  --ink: #eaf5ed;
+  --forest: #a9dbbb;
+  --green: #a9dbbb;
+  --muted: #b7cebe;
+  --line: #365046;
+  --soft: #21392e;
+  --grid-dot: #a9cbb025;
+}
+
+.brand-icon {
+  background: #235c43;
+  color: white;
+}
+.hero {
+  background: radial-gradient(
+    ellipse at 76% 38%,
+    #275343,
+    #132f25 46%,
+    #0f2119 80%
+  );
+  min-height: 540px;
+}
+.hero-campus {
+  position: absolute;
+  inset: -18px;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, #0b2119 0%, #0b2119f2 27%, #0b211987 58%, #0b211925),
+    linear-gradient(0deg, #0b2119a6, transparent 60%),
+    url("/assets/backgrounds/campus.webp") center 56% / cover no-repeat;
+  transform: translate(calc(var(--px) * 11px), calc(var(--py) * 8px));
+}
+.hero-inner {
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 1fr);
+  gap: 30px;
+}
+.hero-label {
+  color: #dcf4e4;
+  border-color: #afd2b56b;
+  background: #1a392d;
+}
+.hero h1 em {
+  color: #a9e6be;
+}
+.hero .gold {
+  background: #a5edda;
+  color: #183427;
+}
+.hero .outline {
+  background: #1a3b30;
+}
+.hero-visual {
+  position: relative;
+  min-width: 0;
+  min-height: 420px;
+  display: grid;
+  align-items: end;
+  justify-items: end;
+}
+.hero-preview {
+  z-index: 1;
+  width: min(100%, 278px);
+  margin: 0;
+  background: #f4faf4;
+  color: #193629;
+  border-color: #d6eadc;
+}
+.preview-header,
+.hero-preview p,
+.preview-controls span,
+.preview-controls button {
+  color: #385d48;
+}
+.live-dot {
+  background: #409681;
+}
+.preview-chart {
+  background: repeating-linear-gradient(
+    to top,
+    #d1e5d6 0 1px,
+    transparent 1px 24px
+  );
+  border-color: #d1e5d6;
+}
+.preview-chart div,
+.preview-controls .play {
+  background: #347758;
+}
+.preview-chart .highlight {
+  background: #a9e9d7;
+  color: #172f35;
+}
+.preview-controls .play {
+  color: white;
+}
+
+.concept-art {
+  display: block;
+  flex-shrink: 0;
+  width: 117px;
+  height: auto;
+  color: var(--art-ink);
+}
+.art-violet {
+  --art-ink: #2b6a4b;
+  --art-tint: #e0f0e4;
+}
+.art-mint {
+  --art-ink: #24685e;
+  --art-tint: #d7f0e8;
+}
+.art-peach {
+  --art-ink: #466537;
+  --art-tint: #e7efda;
+}
+.art-blue {
+  --art-ink: #2b6359;
+  --art-tint: #deeee8;
+}
+.art-rose {
+  --art-ink: #3a6944;
+  --art-tint: #dfecdf;
+}
+[data-theme="dark"] .concept-art {
+  --art-tint: color-mix(in srgb, var(--art-ink) 30%, #182b22);
+  color: color-mix(in srgb, var(--art-ink) 35%, white);
+}
+.subject-card {
+  min-height: 153px;
+  padding-right: 146px;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+.subject-card .concept-art {
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+  width: min(30%, 117px);
+}
+.subject-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px #33305b13;
+}
+.subject-icon {
+  color: #296449;
+}
+.band {
+  background:
+    radial-gradient(circle, var(--grid-dot) 1px, transparent 1px) 0 0 / 18px
+      18px,
+    var(--soft);
+}
+.steps article {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 19px;
+}
+.steps article > svg {
+  color: var(--forest);
+}
+.feature-grid article {
+  padding: 19px 144px 19px 19px;
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+.feature-grid article > .concept-art {
+  position: absolute;
+  right: 14px;
+  top: 19px;
+  width: 112px;
+}
+.feature-grid h2 {
+  margin-top: 0;
+}
+
+.workspace-nav {
+  background: var(--soft);
+}
+.page {
+  position: relative;
+  isolation: isolate;
+}
+.page::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, var(--grid-dot) 1px, transparent 1px) 0
+    0 / 20px 20px;
+  mask-image: linear-gradient(180deg, black 0%, transparent 86%);
+}
+.page .page-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: linear-gradient(110deg, var(--paper), var(--soft));
+  padding: clamp(17px, 3.5vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.page-title .concept-art {
+  width: clamp(68px, 15vw, 138px);
+}
+.page-title p {
+  margin-bottom: 0;
+}
+.simulation-stage {
+  background:
+    radial-gradient(circle, var(--grid-dot) 1px, transparent 1px) 0 0 / 16px
+      16px,
+    var(--soft);
+}
+.bars > div {
+  background: #327652;
+}
+.bars > .active {
+  background: #a9e9d7;
+  color: #172f35;
+}
+
+@media (max-width: 1050px) {
+  .subject-card {
+    padding-right: 92px;
+  }
+}
+@media (max-width: 800px) {
+  .feature-grid article {
+    padding-right: 19px;
+  }
+  .feature-grid article > .concept-art {
+    position: static;
+    width: 82px;
+    margin-bottom: 12px;
+  }
+}
+@media (max-width: 720px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+  }
+  .hero-visual {
+    min-height: 330px;
+    align-items: end;
+    justify-items: end;
+  }
+  .hero-campus {
+    inset: 0;
+    background-position:
+      center,
+      center,
+      61% center;
+    background-image:
+      linear-gradient(
+        180deg,
+        #0b2119f2 0%,
+        #0b2119df 34%,
+        #0b211950 65%,
+        #0b211973
+      ),
+      linear-gradient(90deg, #0b21193b, transparent),
+      url("/assets/backgrounds/campus.webp");
+  }
+  .hero-preview {
+    justify-self: end;
+    width: min(74%, 278px);
+    padding: 14px;
+  }
+  .subject-card {
+    padding-right: 14px;
+  }
+  .subject-card .concept-art {
+    position: static;
+    width: 78px;
+    margin-top: 10px;
+  }
+  .page::before {
+    inset-inline: -16px;
+  }
+}
+@media (prefers-reduced-motion: reduce), (pointer: coarse) {
+  .hero-campus,
+  .subject-card:hover {
+    transform: none;
+  }
+}
+@media print {
+  .page::before,
+  .page-title .concept-art {
+    display: none;
+  }
+}
+
+.catalog-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.catalog-heading .concept-art {
+  width: 55px;
+}
+.catalog-heading h2 {
+  margin: 0;
+}
+@media (max-width: 520px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+  .feature-grid article {
+    padding-right: 110px;
+  }
+  .feature-grid article > .concept-art {
+    position: absolute;
+    width: 80px;
+  }
+  .feature-grid .text-link {
+    white-space: normal;
+  }
+}

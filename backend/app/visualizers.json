@@ -1,0 +1,184 @@
+[
+  {
+    "id": "array",
+    "title": "Array insertion and deletion",
+    "subject": "Data Structures",
+    "input": "1, 7, 3, 5",
+    "complexity": "O(n) shifting"
+  },
+  {
+    "id": "stack",
+    "title": "Stack push and pop",
+    "subject": "Data Structures",
+    "input": "4, 7, 2",
+    "complexity": "O(1) push and pop"
+  },
+  {
+    "id": "queue",
+    "title": "Queue enqueue and dequeue",
+    "subject": "Data Structures",
+    "input": "4, 7, 2",
+    "complexity": "O(1) with a deque"
+  },
+  {
+    "id": "list",
+    "title": "Linked-list traversal",
+    "subject": "Data Structures",
+    "input": "3, 6, 8, 2",
+    "complexity": "O(n) traversal"
+  },
+  {
+    "id": "bst",
+    "title": "Binary search tree",
+    "subject": "Data Structures",
+    "input": "8, 3, 10, 1, 6, 14, 4, 7",
+    "complexity": "O(h) per operation"
+  },
+  {
+    "id": "bfs",
+    "title": "Graph breadth-first search",
+    "subject": "Data Structures",
+    "input": "0-1, 0-2, 1-3, 2-4, 3-4",
+    "complexity": "O(V + E)"
+  },
+  {
+    "id": "dfs",
+    "title": "Graph depth-first search",
+    "subject": "Data Structures",
+    "input": "0-1, 0-2, 1-3, 2-4, 3-4",
+    "complexity": "O(V + E)"
+  },
+  {
+    "id": "bubble",
+    "title": "Bubble sort",
+    "subject": "Algorithms",
+    "input": "34, 18, 54, 29, 68, 41, 48",
+    "complexity": "O(n²) time · O(1) extra space"
+  },
+  {
+    "id": "selection",
+    "title": "Selection sort",
+    "subject": "Algorithms",
+    "input": "34, 18, 54, 29, 68, 41, 48",
+    "complexity": "O(n²) time · O(1) extra space"
+  },
+  {
+    "id": "insertion",
+    "title": "Insertion sort",
+    "subject": "Algorithms",
+    "input": "34, 18, 54, 29, 68, 41, 48",
+    "complexity": "O(n²) worst-case time · O(1) extra space"
+  },
+  {
+    "id": "merge",
+    "title": "Merge sort",
+    "subject": "Algorithms",
+    "input": "34, 18, 54, 29, 68, 41, 48",
+    "complexity": "O(n log n) time · O(n) extra space"
+  },
+  {
+    "id": "quick",
+    "title": "Quick sort",
+    "subject": "Algorithms",
+    "input": "34, 18, 54, 29, 68, 41, 48",
+    "complexity": "O(n log n) average · O(n²) worst case"
+  },
+  {
+    "id": "linear",
+    "title": "Linear search",
+    "subject": "Algorithms",
+    "input": "4, 7, 2, 11, 9",
+    "complexity": "O(n) time"
+  },
+  {
+    "id": "binary",
+    "title": "Binary search",
+    "subject": "Algorithms",
+    "input": "2, 4, 7, 9, 11",
+    "complexity": "O(log n) time on sorted input"
+  },
+  {
+    "id": "fcfs",
+    "title": "First come, first served",
+    "subject": "Operating Systems",
+    "input": "0:5, 1:3, 2:4",
+    "complexity": "Non-preemptive · arrival order"
+  },
+  {
+    "id": "sjf",
+    "title": "Shortest job first",
+    "subject": "Operating Systems",
+    "input": "0:5, 1:3, 2:4",
+    "complexity": "Non-preemptive · shortest available burst"
+  },
+  {
+    "id": "rr",
+    "title": "Round Robin",
+    "subject": "Operating Systems",
+    "input": "0:5, 1:3, 2:4",
+    "complexity": "Preemptive · fixed time quantum"
+  },
+  {
+    "id": "fifo",
+    "title": "FIFO page replacement",
+    "subject": "Operating Systems",
+    "input": "1, 2, 3, 1, 4, 2, 5",
+    "complexity": "Evict the earliest loaded page"
+  },
+  {
+    "id": "lru",
+    "title": "LRU page replacement",
+    "subject": "Operating Systems",
+    "input": "1, 2, 3, 1, 4, 2, 5",
+    "complexity": "Evict the least recently used page"
+  },
+  {
+    "id": "join",
+    "title": "SQL JOINs",
+    "subject": "Databases",
+    "input": "",
+    "complexity": "Matching keys drive the result"
+  },
+  {
+    "id": "er",
+    "title": "ER diagram explorer",
+    "subject": "Databases",
+    "input": "",
+    "complexity": "Entities, relationships and cardinality"
+  },
+  {
+    "id": "normal",
+    "title": "Normalization",
+    "subject": "Databases",
+    "input": "",
+    "complexity": "Separate attributes by functional dependency"
+  },
+  {
+    "id": "osi",
+    "title": "OSI model",
+    "subject": "Computer Networks",
+    "input": "",
+    "complexity": "Seven conceptual layers"
+  },
+  {
+    "id": "packet",
+    "title": "Packet transmission",
+    "subject": "Computer Networks",
+    "input": "",
+    "complexity": "Sender → router → receiver"
+  },
+  {
+    "id": "dns",
+    "title": "DNS resolution",
+    "subject": "Computer Networks",
+    "input": "",
+    "complexity": "Resolver cache and authoritative lookup"
+  },
+  {
+    "id": "http",
+    "title": "HTTP lifecycle",
+    "subject": "Computer Networks",
+    "input": "",
+    "complexity": "Request → response"
+  }
+]
